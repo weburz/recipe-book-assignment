@@ -19,7 +19,7 @@ black = "^26.10.1"
 
 
 [tool.poetry.group.testing.dependencies]
-pytest = "^9.0.3"
+pytest = "^9.2.0"
 
 [build-system]
 requires = ["poetry-core"]
